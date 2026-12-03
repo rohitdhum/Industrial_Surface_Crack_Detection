@@ -1,0 +1,53 @@
+# Dataset images
+CrackDataset/*
+!CrackDataset/Positive/
+!CrackDataset/Negative/
+
+CrackDataset/Positive/*
+!CrackDataset/Positive/.gitkeep
+
+CrackDataset/Negative/*
+!CrackDataset/Negative/.gitkeep
+
+# Processed dataset
+Processed_CrackDataset/
+
+# Trained model files
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+tensorflow_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
